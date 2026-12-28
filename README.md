@@ -4,7 +4,7 @@
 
 **It works on a Mac.** Linux and Windows do not work yet.
 
-> **Not there yet:** PulseTARS is not in the App Store yet. Until it is, only somebody with access to our private source code can build and install the app on your iPhone. If the app no longer opens after seven days, it has to be installed again. It is an early version. On a real iPhone, nobody has tried it with Claude Desktop yet, or tried **Revoke access** and **Unpair**.
+> **Not there yet:** PulseTARS is not in the App Store yet. Until it is, only somebody with access to our private source code can build and install the app on your iPhone. If the app no longer opens after seven days, it has to be installed again. It is an early version. We tried the installation only on a Mac with an Apple processor and macOS 27. On a real iPhone, nobody has tried it with Claude Desktop yet, or tried **Revoke access** and **Unpair**.
 
 **Your data:** an agent gets only what you allow on the iPhone. If its AI model runs in the cloud, the company behind it gets the values too. For Claude, that is Anthropic. An agent can keep what it got.
 
